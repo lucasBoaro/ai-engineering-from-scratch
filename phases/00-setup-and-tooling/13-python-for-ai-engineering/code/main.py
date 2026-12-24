@@ -206,7 +206,7 @@ def sum_squares_generator(n: int) -> int:
     return sum(i * i for i in range(n))
 
 
-def run_demo(n: int = 400, seed: int = 7, batch_size: int = 48, vector_size: int = 200_000) -> dict:
+def run_demo(n: int = 400, seed: int = 8, batch_size: int = 48, vector_size: int = 200_000) -> dict:
     records = make_dataset(n, seed)
     with tempfile.TemporaryDirectory() as tmp:
         from_csv = load_records(save_records(records, Path(tmp) / "data.csv"))
